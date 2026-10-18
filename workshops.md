@@ -53,23 +53,32 @@ permalink: /workshops/
 				<h2>Upcoming Events</h2>
 				<div class="workshops-luma-embed">
 					<iframe
+						src="https://lu.ma/embed/event/o0qng7jz/simple"
+						width="100%"
+						height="450"
+						frameborder="0"
+						style="border-radius: var(--radius-md);"
+						allow="fullscreen; payment"
+						aria-label="Halloween Mask Lab: Vacuum Form 101 & Paint event details and registration">
+					</iframe>
+				</div>
+				<a href="https://luma.com/o0qng7jz" target="_blank" rel="noopener noreferrer" class="workshops-luma-link">View & RSVP on Luma →</a>
+			</div>
+
+			<div class="workshops-events-column">
+				<h2>Past Events</h2>
+				<div class="workshops-luma-embed">
+					<iframe
 						src="https://lu.ma/embed/event/tf7lsyfm/simple"
 						width="100%"
 						height="450"
 						frameborder="0"
 						style="border-radius: var(--radius-md);"
 						allow="fullscreen; payment"
-						aria-label="Upcoming workshop event details and registration">
+						aria-label="Vacuum Forming 101: Quick Pull Workshop event details">
 					</iframe>
 				</div>
-				<a href="https://luma.com/tf7lsyfm" target="_blank" rel="noopener noreferrer" class="workshops-luma-link">View & RSVP on Luma →</a>
-			</div>
-
-			<div class="workshops-events-column">
-				<h2>Past Events</h2>
-				<div class="workshops-events-placeholder">
-					<p>Past workshop recaps and links will be added here soon.</p>
-				</div>
+				<a href="https://luma.com/tf7lsyfm" target="_blank" rel="noopener noreferrer" class="workshops-luma-link">View on Luma →</a>
 			</div>
 		</div>
 
