@@ -60,6 +60,9 @@ navigation:
     url: "/projects/"
   - title: "Workshops"
     url: "/workshops/"
+  - title: "Resume"
+    url: "/assets/docs/Josephine_Odusanya_Resume.pdf"
+    external: true
   - title: "Contact"
     url: "/contact/"
 
